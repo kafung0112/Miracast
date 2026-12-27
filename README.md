@@ -27,7 +27,7 @@ A lightweight, native Android Miracast (Wi-Fi Display) receiver designed for roo
 ---
 
 ## Installation & Setup
-1. Download the latest **`app-release.apk`** from the [Releases](../../releases) page.
+1. Download the latest **`Miracast-v1.0.0.apk`** from the [Releases](../../releases) page.
 2. Install it onto your rooted Android TV box:
    ```bash
    adb install -r app-release.apk
