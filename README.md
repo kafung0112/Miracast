@@ -1,4 +1,3 @@
-# Miracast
 # Wireless Display (Miracast Receiver) for Rooted Android TV Boxes
 
 A lightweight, native Android Miracast (Wi-Fi Display) receiver designed for rooted Android TV boxes. Cast your **Windows 10/11 PC (`Win + K`)**, **Samsung Smart View**, or **Android Wireless Projection** directly to your TV over 5GHz Wi-Fi Direct—with zero extra apps required on the sender device.
