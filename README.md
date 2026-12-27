@@ -30,7 +30,7 @@ A lightweight, native Android Miracast (Wi-Fi Display) receiver designed for roo
 1. Download the latest **`Miracast-v1.0.0.apk`** from the [Releases](../../releases) page.
 2. Install it onto your rooted Android TV box:
    ```bash
-   adb install -r app-release.apk
+   adb install -r Miracast-v1.0.0.apk
    ```
 3. Launch **Wireless Display** on your TV box and **grant Root (`su`) and Location / Nearby Wi-Fi Devices permissions** when prompted.
 4. Once the status shows **Ready to connect**, connect from your Windows PC (`Win + K`) or phone.
